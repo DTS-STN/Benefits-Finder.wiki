@@ -12,6 +12,9 @@ The Benefits Finder is a product being built by the Digital Excellence and Clien
 
 Content to identify business level objectives, alignment with other products within BDM.
 
+* [Trello Board (non-dev tasks)](https://trello.com/b/zg4quA2k/benefits-finder-non-dev-tasks)
+* [Jira Board](https://bf-decd.atlassian.net/secure/RapidBoard.jspa?projectKey=BF&rapidView=1)
+
 * [In-depth Detailed Cross Product Roadmap](https://014gc.sharepoint.com/:x:/r/sites/DECD/_layouts/15/Doc.aspx?sourcedoc=%7B37E2E907-6E4F-43EA-8463-3E02120C2C7D%7D&file=Service%20Canada%20Digital%20Centre.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1) _Internal_
 * [Product Canvas](https://014gc.sharepoint.com/:p:/r/sites/DECD/_layouts/15/Doc.aspx?sourcedoc=%7B3DE8959C-8A40-4D64-A2BE-211118E18D94%7D&file=Digital%20Channel%20Product%20Landscape.pptx&action=edit&mobileredirect=true&DefaultItemOpen=1) _Internal_
 * [Cross Product Landscape](https://miro.com/app/board/o9J_lNDQQX8=/?moveToWidget=3074457356649537910&cot=14)
@@ -23,6 +26,12 @@ Documentation identifying the various design elements informing the build
 
 * [WireFrames](https://www.figma.com/file/WuCUDPbkJIupJN0e5GA2tQ/BDM-DECD-Benefits-Finder)
 * [DesignSystem](https://www.figma.com/file/9LVfXvyx75Hh7H6eXrDBL4/Service-Canada-Digital-Centre-Design-System?node-id=3%3A2)
+
+### Content Docs
+
+Documentation to build and capture the content we will use in the product.
+
+* [Benefit Details](https://014gc.sharepoint.com/:x:/r/sites/DECD/_layouts/15/Doc.aspx?sourcedoc=%7B6868F58C-CB6A-46E9-96CD-8655674BBC60%7D&file=Benefit%20Detail%20Information%20Architecture.xlsx&action=default&mobileredirect=true) _Internal_
 
 ### Research Documentation
 
