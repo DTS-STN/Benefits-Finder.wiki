@@ -1,24 +1,42 @@
 # Welcome to the Benefits Finder Wiki!
 
-We are using this space to work in the open and to document work and record of decisions by the development team.
+We are using this space to work in the open and to document work and record of decisions by the product team.
 
 ## What is the Benefits Finder? 
 
-The Benefits Finder is a product being built by the Digital Excellence and Client Data (DECD) unit within Employment and Social Development Canada (ESDC) which is a department of the Government of Canada. This product is part of a larger project occurring within ESDC to modernize benefits delivery to Canadian citizens and residents aptly called Benefits Delivery Modernization (BDM) . The goal of this product is to be part of a digital platform where the general public is able to be see, test and provide feedback on `Alphas` which are early stage products under development by DECD and partners. This will allow early and rapid collection of user feedback which is vital in delivering useful products with excellent user experience.
+The Benefits Finder is a product being built by the Digital Excellence and Client Data (DECD) unit within Employment and Social Development Canada (ESDC) which is a department of the Government of Canada. This product is part of a larger project occurring within ESDC to modernize benefits delivery to Canadian citizens and residents aptly called Benefits Delivery Modernization (BDM) . The goal of this product is to be part of a digital platform where the general public is able ..._content coming soon_
 
 ## What Can I Expect to Find in This Wiki
 
-`Design Documents`: These are technical documents which outline in detail how a feature on the Benefits Finder product is accomplished. We use these to ensure consistency across our team when working together on a particular feature 
+### Project Management Material
 
-`Record of Decisions`: Decisions we have come up with as a team whether technical or in a particular way of working
+Content to identify business level objectives, alignment with other products within BDM.
 
-`Technical Documentation`: Technical documentation on aspects of an application or particular tools we are using 
+* [In-depth Detailed Cross Product Roadmap](https://014gc.sharepoint.com/:x:/r/sites/DECD/_layouts/15/Doc.aspx?sourcedoc=%7B37E2E907-6E4F-43EA-8463-3E02120C2C7D%7D&file=Service%20Canada%20Digital%20Centre.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1) _Internal_
+* [Product Canvas](https://014gc.sharepoint.com/:p:/r/sites/DECD/_layouts/15/Doc.aspx?sourcedoc=%7B3DE8959C-8A40-4D64-A2BE-211118E18D94%7D&file=Digital%20Channel%20Product%20Landscape.pptx&action=edit&mobileredirect=true&DefaultItemOpen=1) _Internal_
+* [Cross Product Landscape](https://miro.com/app/board/o9J_lNDQQX8=/?moveToWidget=3074457356649537910&cot=14)
+* [Cross Product Roadmap](https://miro.com/app/board/o9J_lNDQQX8=/?moveToWidget=3074457357126426968&cot=14)
 
-## Design Documents 
+### Design Docs
+
+Documentation identifying the various design elements informing the build
+
+* [WireFrames](https://www.figma.com/file/WuCUDPbkJIupJN0e5GA2tQ/BDM-DECD-Benefits-Finder)
+* [DesignSystem](https://www.figma.com/file/9LVfXvyx75Hh7H6eXrDBL4/Service-Canada-Digital-Centre-Design-System?node-id=3%3A2)
+
+### Research Documentation
+
+Material to identify research done for the product that has informed decisions made.
+
+* [Discovery Exploration](https://miro.com/app/board/o9J_lMaEs90=/)
+* [Wireframe Exploration](https://www.figma.com/file/LnZ8MMwOerXCn765WDhh1O/Deloitte's-Work-on-Benefit-Finder)
+
+### Record of Decisions
+
+Decisions we have come up with as a team.
+
+### Technical Documentation
+
+Outline in detail how a feature on the Benefits Finder product is accomplished. We use these to ensure consistency across our team when working together on a particular feature or tools we are using.
 
 
-## Repositories
-
-| Repository Name           | Repository Link  🔗                        | Repository Description                    |
-|---------------------------|--------------------------------------------|-------------------------------------------|
-| Benefits-Finder           | https://github.com/DTS-STN/Benefits-Finder | Next JS front end application             |
