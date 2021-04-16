@@ -4,7 +4,24 @@ We are using this space to work in the open and to document work and record of d
 
 ## What is the Benefits Finder? 
 
-The Benefits Finder is a product being built by the Digital Excellence and Client Data (DECD) unit within Employment and Social Development Canada (ESDC) which is a department of the Government of Canada. This product is part of a larger project occurring within ESDC to modernize benefits delivery to Canadian citizens and residents aptly called Benefits Delivery Modernization (BDM) . The goal of this product is to be part of a digital platform where the general public is able ..._content coming soon_
+The Benefits Finder is a product being built by the Digital Excellence and Client Data (DECD) unit within Employment and Social Development Canada (ESDC) which is a department of the Government of Canada. This product is part of a larger project occurring within ESDC to modernize benefits delivery to Canadian citizens and residents aptly called Benefits Delivery Modernization (BDM).
+
+It’s ultimate goal is to get users to benefits they are likely eligible for as quickly as possible while still feeling empowered and informed on the decisions they make.
+
+The Benefit Finder tool may eventually be comprised of many sub-components, such as:
+* Search
+* Benefit Detail Management
+* Self-Assessment Tool
+* Eligibility Engine
+* Benefits Tracker
+
+_**Additional Note**: There is a desire to avoid two main things in the product prototype: the word “benefit”, and the use of forms._
+
+## Product General Timeline
+
+* **July 2021** - Alpha prototype launch (anonymous users)
+* **November 2021** - Simulation, demonstration of end-to-end benefit delivery
+* **March 2022** - MVP
 
 ## What Can I Expect to Find in This Wiki
 
