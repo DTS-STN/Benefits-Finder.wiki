@@ -15,6 +15,15 @@ The Benefit Finder tool may eventually be comprised of many sub-components, such
 * Eligibility Engine
 * Benefits Tracker
 
+### Initial Development and Design Focus
+
+With the initial development and design of the product, we want to focus on the following key aspects, in order of priority:
+
+1. **Self-Assessment tool** - A tool that could be used to perform a "self-assessment" on their situation against the eligibility criteria of services.
+2. **Simplified Services Register** - A tool that is about simplifying the information about services, enabling and empowering clients to make informed decisions on the services they apply to.
+3. **Use of Modern Language** - A tool that focuses on describing the services in a way that is easily interpreted by the general public (education factor included). Focusing on outcomes and actions over titles and labels.
+4. **Personalization** - A tool that dynamically evolves as it learns about the user interacting with it, providing customized views and recommendations relevant to their situation, while keeping the user in full control.
+
 _**Additional Note**: There is a desire to avoid two main things in the product prototype: the word “benefit”, and the use of forms._
 
 ## Product General Timeline
