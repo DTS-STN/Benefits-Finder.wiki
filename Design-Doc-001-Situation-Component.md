@@ -25,7 +25,8 @@ For developers, the situation component, situated in index.js, is called Drawer.
 <DrawerItem>
 // New item/question/component goes here
 </DrawerItem>
-</Drawer>```
+</Drawer>
+```
 
 ## Goals and Non-Goals 
 
