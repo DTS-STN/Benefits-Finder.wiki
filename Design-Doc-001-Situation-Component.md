@@ -11,39 +11,48 @@ Reviewers: TBD
 
 This design document is to inform the reader how to use the Situation component on Benefit Finder. It will also help developers understand how to add sub-components into the Situation component.
 
+Note: For developers, situation component is also called Drawer component in the code.
+
 ## Context
 
 Benefit Finder is an application to help users find Canadian benefits as quickly as possible with the less amount of questions asked to the users. To evaluate eligibility, a minimum of questions must be asked. This is where the Situation component comes in. this component will be filled with simple questions like your province, your age, your average salary, and more. 
 
-As the questions are answered (values are entered in the fields), the list of benefits on the same page will dynamically filter/reorder, detecting eligibility. 
+As the questions are answered (values are entered in the fields), the list of benefits on the same page will dynamically filter/reorder, detecting eligibility.
+
+For developers, the situation component, situated in index.js, is called Drawer.js because it acts as a drawer on mobile. Every question in the drawer is warped with a component called DrawerItem.js to keep the style organised. So to add a new drawer item or question in the drawer, wrap whatever is added in between a DrawerItem component inside the Drawer component like this:
+<Drawer>
+  <DrawerItem>
+    // New item/question/component goes here
+  </DrawerItem>
+</Drawer>
 
 ## Goals and Non-Goals 
 
 ### Goals 
 
-* describe the desired user impacts of the solution and what you want it to achieve from different user perspectives
-* describe how you will measure success
+The goal of this component is to help refine the eligibility evaluation for each user. In other words, the goal is to personalise the list of benefits depending on the user's criteria. The list of benefits should be ordered by priority of eligibility. For example, if a user enters an age of 18, the Old Age Security benefit would be at the bottom of the page, disabled. On the other hand, if a user enters an age of 65, the Old Age Security would be at the top of the page, enabled.
+
+Defining this being successful is when the correct benefits are displayed depending on the criteria entered in the Situation Component. In addition, the benefits that the user is not eligible for are placed at the bottom of the list, greyed out. The reason why the benefits are never hidden is because the user might want to see what the benefit is and why they are not eligible.
 
 ### Non-Goals 
 
-* describe what this solution is not trying to achieve and what will not be fixed or implemented by this solution 
+In terms of non-goals, it is important to understand that Benefits Finder is trying to bring users as close as possible to the benefits they are eligible for. However, Benefits Finder is not 100% accurate and can sometimes not know the eligibility status for the user. Thus, the situation component should not be relied on to find all benefits applicable for the user. It is simply made to bring each user closer to their eligible benefits depending on their criteria.
 
 
 ## Milestones 
 
-What are the high level checkpoints and when do we want to achieve them 
+User Story: https://bf-decd.atlassian.net/browse/BF-102
 
-`Start Date: [ some date ]`
+`Start Date: May 14th, 2021`
 
 ```
-Milestone 1 - [ goal ] [date]
-Milestone 2 - [ goal ] [date]
-.
-.
-.
+Milestone 1 - **Drawer Component Mobile**, Container to store every questions in Mobile view. May 19th, 2021.
+Milestone 2 - **Drawer Component Desktop**, Container to store every questions in Desktop view. May 20th, 2021.
+Milestone 3 - **DrawerItem Component**, Style all items in the Drawer component. May 20th, 2021.
+Milestone 4 - **Move Situation in Drawer**, Placed all questions in the Drawer component. May 21st, 2021.
 ```
 
-`End Date: [ some date ]`
+`End Date: May 21st, 2021`
 
 ## Existing Solution 
 
