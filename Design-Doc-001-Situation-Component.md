@@ -5,7 +5,7 @@ status of design doc:
 
 Authors: Benoit Cloutier
 
-Reviewers: TBD
+Reviewers: Thomas Dacey, TBD
 
 ## Overview  
 
@@ -16,7 +16,7 @@ Note: For developers, situation component is also called Drawer component in the
 
 ## Context
 
-Benefit Finder is an application to help users find Canadian benefits as quickly as possible with the less amount of questions asked to the users. To evaluate eligibility, a minimum of questions must be asked. This is where the Situation component comes in. this component will be filled with simple questions like your province, your age, your average salary, and more. 
+Benefit Finder is an application to help users find Canadian benefits as quickly as possible with the least amount of questions asked to the users. To evaluate potential eligibility, a minimum number of questions must be asked to prioritise the benefits order. This is where the Situation component comes in. this component will be filled with simple questions like your province, your age, your average salary, and more. 
 
 As the questions are answered (values are entered in the fields), the list of benefits on the same page will dynamically filter/reorder, detecting eligibility.
 
