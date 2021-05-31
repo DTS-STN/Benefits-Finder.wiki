@@ -1,6 +1,5 @@
 # Situation Design Document
 
-status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
 Authors: Benoit Cloutier
