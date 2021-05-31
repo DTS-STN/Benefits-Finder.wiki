@@ -1,4 +1,4 @@
-# [ Situation Design Document ]
+# Situation Design Document
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
@@ -56,7 +56,7 @@ Milestone 4 - **Move Situation in Drawer**, Placed all questions in the Drawer c
 
 ## Existing Solution 
 
-If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
+Since Benefits Finder is new, the Situation component is also new. However, it is being paired with an already existing asset called "Filter by Life Bundle". This existing component orders the benefit list by groups called Life Bundles, think of it as categories. The Situation component refines the ordering with the entered values.
 
 ## Proposed Solution 
 
