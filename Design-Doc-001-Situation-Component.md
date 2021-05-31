@@ -11,6 +11,8 @@ Reviewers: TBD
 
 This design document is to inform the reader how to use the Situation component on Benefit Finder. It will also help developers understand how to add sub-components into the Situation component.
 
+![Situation Component](wiki/images/Situation.png)
+
 Note: For developers, situation component is also called Drawer component in the code.
 
 ## Context
