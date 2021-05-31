@@ -78,15 +78,12 @@ Next, End-to-End test needs to be implemented when making the API request to set
 
 ## Additional Impacts
  
-examples:
-* Will this require an increase resources ( Devs, DevOps ect )
-* Any security implications ? 
-* Does this need to be communicated in any way to effected stakeholders ? 
+* Eligibility evaluation is still unclear to where we will eventually be getting it from: Open source eligibility evaluator or we build our own?
 
 
-## Open Questions 
+## Open Comments 
 
-Any open questions that can't be currently addressed
+Edit this document as you see fit. 
 
 
  
