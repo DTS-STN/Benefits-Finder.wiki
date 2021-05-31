@@ -20,11 +20,11 @@ Benefit Finder is an application to help users find Canadian benefits as quickly
 As the questions are answered (values are entered in the fields), the list of benefits on the same page will dynamically filter/reorder, detecting eligibility.
 
 For developers, the situation component, situated in index.js, is called Drawer.js because it acts as a drawer on mobile. Every question in the drawer is warped with a component called DrawerItem.js to keep the style organised. So to add a new drawer item or question in the drawer, wrap whatever is added in between a DrawerItem component inside the Drawer component like this:
-`<Drawer>`\n
-  `<DrawerItem>`
-    `// New item/question/component goes here`
-  `</DrawerItem>`
-`</Drawer>`
+```<Drawer>```
+  ```<DrawerItem>```
+    ```// New item/question/component goes here```
+  ```</DrawerItem>```
+```</Drawer>```
 
 ## Goals and Non-Goals 
 
@@ -61,6 +61,11 @@ Since Benefits Finder is new, the Situation component is also new. However, it i
 ## Proposed Solution 
 
 Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
+
+Every time a value is changed in the Situation component is changed, the values are stored in a React state hook. A useEffect is "listening" to this state for a change which makes an API POST request to a endpoint called "/api/situation.js". Every time the useEffect is called, it automatically re-renders the page. This endpoint receives the situation state hook as a JSON object and stores it in a cookie as a serialized string. This cookie is used in the back-end as a way to manage the benefit list.
+
+On page load, the cookies are read and stored in the react state hook as well as selecting the values in the Situation component.
+
 
 ## Testability, Monitoring and Alerting 
 
