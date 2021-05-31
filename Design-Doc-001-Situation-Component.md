@@ -20,7 +20,7 @@ Benefit Finder is an application to help users find Canadian benefits as quickly
 As the questions are answered (values are entered in the fields), the list of benefits on the same page will dynamically filter/reorder, detecting eligibility.
 
 For developers, the situation component, situated in index.js, is called Drawer.js because it acts as a drawer on mobile. Every question in the drawer is warped with a component called DrawerItem.js to keep the style organised. So to add a new drawer item or question in the drawer, wrap whatever is added in between a DrawerItem component inside the Drawer component like this:
-`<Drawer>\n`
+`<Drawer>`\n
   `<DrawerItem>`
     `// New item/question/component goes here`
   `</DrawerItem>`
