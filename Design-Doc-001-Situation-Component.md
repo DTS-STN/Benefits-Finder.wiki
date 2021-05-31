@@ -11,7 +11,6 @@ Reviewers: TBD
 
 This design document is to inform the reader how to use the Situation component on Benefit Finder. It will also help developers understand how to add sub-components into the Situation component.
 
-![Situation Component](wiki/images/Situation.png)
 
 Note: For developers, situation component is also called Drawer component in the code.
 
@@ -71,7 +70,9 @@ On page load, the cookies are read and stored in the react state hook as well as
 
 ## Testability, Monitoring and Alerting 
 
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
+Since the Situation component engages with multiple parts of the system, many tests are created. To start, we have unit tests for both the Drawer component (situation container) and the DrawerItem component. Both components have accessibility unit tests using jest-axe, and a simple unit test to ensure they are displayed on the page.
+
+Next, End-to-End test needs to be implemented when making the API request to set the cookies. this test should ensure that when values are changed in the Situation component, the cookies are set accordingly. 
 
 ## Additional Impacts
  
