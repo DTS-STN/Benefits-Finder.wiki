@@ -62,9 +62,7 @@ Since Benefits Finder is new, the Situation component is also new. However, it i
 
 ## Proposed Solution 
 
-Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
-
-Every time a value is changed in the Situation component is changed, the values are stored in a React state hook. A useEffect is "listening" to this state for a change which makes an API POST request to a endpoint called "/api/situation.js". Every time the useEffect is called, it automatically re-renders the page. This endpoint receives the situation state hook as a JSON object and stores it in a cookie as a serialized string. This cookie is used in the back-end as a way to manage the benefit list.
+When a value is changed in the drawer component their situation is created/updated, the values are stored in a React state hook called situation. A useEffect is "listening" to this state for a change which makes an API POST request to a endpoint called "/api/situation.js". Every time the useEffect is called, it automatically re-renders the page. This endpoint receives the situation state hook as a JSON object and stores it in a cookie as a serialized string. This cookie is used in the back-end as a way to manage the benefit list.
 
 On page load, the cookies are read and stored in the react state hook as well as selecting the values in the Situation component.
 
@@ -78,7 +76,7 @@ Next, End-to-End test needs to be implemented when making the API request to set
 ## Additional Impacts
  
 * Eligibility evaluation is still unclear to where we will eventually be getting it from: Open source eligibility evaluator or we build our own?
-
+* The cookie storing situation information is a temporary solution
 
 ## Open Comments 
 
