@@ -77,6 +77,7 @@ Next, End-to-End test needs to be implemented when making the API request to set
  
 * Eligibility evaluation is still unclear to where we will eventually be getting it from: Open source eligibility evaluator or we build our own?
 * The cookie storing situation information is a temporary solution
+* Unsure what user information is allowed to be collected and stored
 
 ## Open Comments 
 
