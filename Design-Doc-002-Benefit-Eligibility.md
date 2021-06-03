@@ -31,23 +31,6 @@ Benefit Finder is intended to have many benefits with a need to prioritise by re
 * Benefit content will not be included
 * Implementation of all possible eligibility criteria (the tool should be a generalist for potential benefit matches)
 
-
-## Milestones 
-
-What are the high level checkpoints and when do we want to achieve them 
-
-`Start Date: [ some date ]`
-
-```
-Milestone 1 - [ goal ] [date]
-Milestone 2 - [ goal ] [date]
-.
-.
-.
-```
-
-`End Date: [ some date ]`
-
 ## Existing Solution 
 
 If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
