@@ -33,7 +33,9 @@ Benefit Finder is intended to have many benefits with a need to prioritise by re
 
 ## Existing Solution 
 
-If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
+Existing Code: [api/benefits.js](https://github.com/DTS-STN/Benefits-Finder/blob/main/pages/api/benefits.js)
+
+The existing solution would ideally be separated out of Benefits Finder as it is likely to be complex and has potential to be reusable. The eligibility score is quite primitive as an enum (NOT_ELIGIBLE, POTENTIALLY_ELIGIBLE and ELIGIBLE) which makes it hard to highlight very important benefits. Currently a user must qualify on all eligibility criteria for a benefit and having two paths with different criteria is not supported. Returning criteria belonging to a benefit and whether they have passed or failed is not supported.
 
 ## Proposed Solution 
 
