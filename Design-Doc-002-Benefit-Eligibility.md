@@ -16,18 +16,20 @@ High level summary describing what this design doc entails. Should inform the re
 
 Related story: [Eligibility Filters](https://bf-decd.atlassian.net/browse/BF-115?atlOrigin=eyJpIjoiYjM1YWU2NWM2N2JkNDNkZjg0ZGJjNzA3Yjk5MjFkODIiLCJwIjoiaiJ9)
 
-Benefit Finder is intended to have many benefits with a need to prioritise by relevance for the end user. The concept is when a user selects a value for their situation using the drawer component, that the input can be filtered through a set of eligibility criteria related to benefits giving a relevance score. The relevance score will then be used to order the benefits by most likely eligible and grey out benefits deemed not eligible.
+Benefit Finder is intended to have many benefits with a need to prioritise by relevance for the end user. The concept is when a user selects a value for their situation using the drawer component, that the input can be filtered through a set of eligibility criteria related to benefits returning a relevance score. The relevance score will then be used to order the benefits by most likely eligible and grey out benefits deemed not eligible. Since we can't guarantee accurate results all benefits will still be displayed with their eligibility criteria showing why it did or did not pass.
 
 ## Goals and Non-Goals 
 
 ### Goals 
 
-* describe the desired user impacts of the solution and what you want it to achieve from different user perspectives
-* describe how you will measure success
+* Benefits have a prioritisation based on eligibility criteria
+* Eligibility criteria will be returned with passed/failed/unknown
+* Eligibility criteria to remain at a high level
 
 ### Non-Goals 
 
-* describe what this solution is not trying to achieve and what will not be fixed or implemented by this solution 
+* Benefit content will not be included
+* Implementation of all possible eligibility criteria (the tool should be a generalist for potential benefit matches)
 
 
 ## Milestones 
