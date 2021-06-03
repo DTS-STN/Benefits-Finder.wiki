@@ -1,6 +1,6 @@
 ⚠️ _Note: this template is [a copy of the one in the Alpha-Site Wiki](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-Template)._ ⚠️
 
-# [ Title of Design Doc ]
+# [Editing Design Doc 002 Benefit Eligibility]
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
