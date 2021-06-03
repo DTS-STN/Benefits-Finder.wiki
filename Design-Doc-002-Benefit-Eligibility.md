@@ -1,12 +1,7 @@
-⚠️ _Note: this template is [a copy of the one in the Alpha-Site Wiki](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-Template)._ ⚠️
-
-# [Editing Design Doc 002 Benefit Eligibility]
+# Design Doc 002 Benefit Eligibility
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
-![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
-![finalized status](https://img.shields.io/badge/Status-Finalized-green)
-![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
 
 Authors: [Names of who Authored this Design Doc]
 
@@ -19,7 +14,9 @@ High level summary describing what this design doc entails. Should inform the re
 
 ## Context
 
-A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
+Related story: [Eligibility Filters](https://bf-decd.atlassian.net/browse/BF-115?atlOrigin=eyJpIjoiYjM1YWU2NWM2N2JkNDNkZjg0ZGJjNzA3Yjk5MjFkODIiLCJwIjoiaiJ9)
+
+Benefit Finder is intended to have many benefits with a need to prioritise by relevance for the end user. The concept is when a user selects a value for their situation using the drawer component, that the input can be filtered through a set of eligibility criteria related to benefits giving a relevance score. The relevance score will then be used to order the benefits by most likely eligible and grey out benefits deemed not eligible.
 
 ## Goals and Non-Goals 
 
