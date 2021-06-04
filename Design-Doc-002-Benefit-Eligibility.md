@@ -52,6 +52,8 @@ examples:
 * Any security implications ? 
 * Does this need to be communicated in any way to effected stakeholders ? 
 
+## Risks
+* No business rules to follow
 
 ## Open Questions 
 
