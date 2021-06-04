@@ -19,7 +19,7 @@ Benefit Finder is an application to help users find Canadian benefits as quickly
 
 As the questions are answered (values are entered in the fields), the list of benefits on the same page will dynamically filter/reorder, detecting eligibility.
 
-For developers, the situation component, situated in index.js, is called Drawer.js because it acts as a drawer on mobile. Every question in the drawer is warped with a component called DrawerItem.js to keep the style organised. So to add a new drawer item or question in the drawer, wrap whatever is added in between a DrawerItem component inside the Drawer component like this:
+For developers, the situation component, situated in index.js, is called Drawer.js because it acts as a drawer on mobile. Every question in the drawer is wrapped with a component called DrawerItem.js to keep the style organised. So to add a new drawer item or question in the drawer, wrap whatever is added in between a DrawerItem component inside the Drawer component like this:
 ```
 <Drawer>
   <DrawerItem>
@@ -38,7 +38,7 @@ Defining this being successful is when the correct benefits are displayed depend
 
 ### Non-Goals 
 
-In terms of non-goals, it is important to understand that Benefits Finder is trying to bring users as close as possible to the benefits they are eligible for. However, Benefits Finder is not 100% accurate and can sometimes not know the eligibility status for the user. Thus, the situation component should not be relied on to find all benefits applicable for the user. It is simply made to bring each user closer to their eligible benefits depending on their criteria.
+In terms of non-goals, it is important to understand that Benefits Finder is trying to bring users as close as possible to the benefits they are eligible for. However, Benefits Finder is not 100% accurate and can sometimes not know the eligibility status for the user. Thus, the situation component should not be relied on to find all benefits applicable for the user. It is simply made to bring each user closer to their eligible benefits depending on their criteria. 
 
 
 ## Milestones 
@@ -64,14 +64,14 @@ Since Benefits Finder is new, the Situation component is also new. However, it i
 
 When a value is changed in the drawer component their situation is created/updated, the values are stored in a React state hook called situation. A useEffect is "listening" to this state for a change which makes an API POST request to a endpoint called "/api/situation.js". Every time the useEffect is called, it automatically re-renders the page. This endpoint receives the situation state hook as a JSON object and stores it in a cookie as a serialized string. This cookie is used in the back-end as a way to manage the benefit list.
 
-On page load, the cookies are read and stored in the react state hook as well as selecting the values in the Situation component.
+On page load, the cookies are read and stored in the react state hook as well as selecting the values in the Situation component. If there is no existing cookie at all (as opposed to an existing but empty cookie), then Benefits Finder will attempt to locate the user using their IP address.
 
 
 ## Testability, Monitoring and Alerting 
 
 Since the Situation component engages with multiple parts of the system, many tests are created. To start, we have unit tests for both the Drawer component (situation container) and the DrawerItem component. Both components have accessibility unit tests using jest-axe, and a simple unit test to ensure they are displayed on the page.
 
-Next, End-to-End test needs to be implemented when making the API request to set the cookies. this test should ensure that when values are changed in the Situation component, the cookies are set accordingly. 
+Next, End-to-End test needs to be implemented when making the API request to set the cookies. This test should ensure that when values are changed in the Situation component, the cookies are set accordingly. 
 
 ## Additional Impacts
  
