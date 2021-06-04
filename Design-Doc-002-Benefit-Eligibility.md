@@ -54,6 +54,8 @@ examples:
 
 ## Risks
 * No business rules to follow
+* How me match eligibility criteria to benefits is unclear
+* How we determine eligibility criteria is unclear
 
 ## Open Questions 
 
